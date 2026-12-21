@@ -1,0 +1,21 @@
+.a {
+  grid-template: [linename] 100px/[columnname1] 30% [columnname2] 70%;
+}
+.wrapper {
+  display: grid;
+  grid-template-columns: [col1-start] 1fr [col2-start] 1fr [col3-start] 1fr [cols-end];
+  grid-template-rows: [row1-start] 100px [row2-start] 100px [rows-end];
+}
+.b {
+  grid-template-columns: [first nav-start] 150px [main-start] 1fr [last];
+  grid-template-columns: repeat(3, [col-start] 1fr [col-end]);
+  grid-template-columns: auto [col4-start] 50px;
+  grid-template-columns: minmax(100px, 1fr) [col-end];
+  grid: [row1-start] "header header" 100px [row1-end]/1fr 2fr;
+  grid-template-columns: [red] 1fr [min] 1fr [];
+}
+.c {
+  width: 10px;
+  grid-template-columns: 10px [col-end] 1fr;
+  grid-template-columns: 10px [col-end] 1fr;
+}
