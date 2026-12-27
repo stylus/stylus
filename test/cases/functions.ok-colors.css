@@ -1,0 +1,9 @@
+:root {
+  --accent: oklch(0.65 0.15 245/35%);
+  color: oklab(0.6 0.1 0.2/0.4);
+  background: OKLCH(0.65 0.15 245/0.4);
+  outline-color: oklch(0.65 0.15 120);
+}
+.custom {
+  width: 10px;
+}
