@@ -1,0 +1,12 @@
+opacity = 35%
+:root
+  --accent: oklch(0.65 0.15 245 / opacity)
+  color: oklab(0.6 0.1 (0.4 / 2) / 0.4)
+  background: OKLCH(0.65 0.15 245/.4)
+  outline-color: oklch(0.65 0.15 (240 / 2))
+
+oklch(value)
+  return value
+
+.custom
+  width: oklch(20px / 2)
