@@ -1,0 +1,33 @@
+// @container queries keep the CSS 'and' keyword (#2746)
+@container grid-auto (min-width: 25em) and (max-width: 50em)
+  .grid-auto
+    --n: 2
+
+@container (min-width: 25em) && (max-width: 50em)
+  a
+    color: red
+
+@container style(--theme: dark) and style(--x: 1) {
+  a {
+    color: red
+  }
+}
+
+@-webkit-container (a: 1) and (b: 2)
+  a
+    color: red
+
+@container foo
+  @container (a: 1) and (b: 2) and (c: 3)
+    a
+      color: red
+
+// '&&' inside a string is left alone
+@container "a && b" (min-width: 1px)
+  a
+    color: red
+
+// logical operators elsewhere are unaffected
+a
+  b: 1 && 2
+  c: true and false
