@@ -1,0 +1,11 @@
+.test {
+  color: #008000;
+}
+.test .outer {
+  color: #008000;
+  color: #ff0;
+}
+.test .loop {
+  height: 10px;
+  width: 20px;
+}
